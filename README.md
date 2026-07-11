@@ -169,7 +169,7 @@ npm run dev
 
 The frontend runs on `http://localhost:5173` by default.
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Create a `.env` file inside `backend-project/` based on `.env.example`:
 
@@ -187,7 +187,7 @@ CORS_ORIGIN=http://localhost:5173
 
 For Docker Compose, copy `.env.docker.example` to `.env` in the project root instead — see [Option A above](#option-a--docker-compose-easiest-one-command).
 
-## 📡 API Endpoints
+## API Endpoints
 
 | Method | Endpoint                 | Description                               | Auth Required |
 | ------ | ------------------------ | ----------------------------------------- | :-----------: |
@@ -201,13 +201,13 @@ For Docker Compose, copy `.env.docker.example` to `.env` in the project root ins
 
 `/api/auth/login` and `/api/auth/register` are rate-limited per IP and return `429` when exceeded. A locked account returns `423` on login.
 
-## 🔮 Possible Future Improvements
+## Possible Future Improvements
 
 - Budget limits & alerts per category
 - Export transactions to CSV/PDF
 - Recurring transactions
 - Dark mode
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
