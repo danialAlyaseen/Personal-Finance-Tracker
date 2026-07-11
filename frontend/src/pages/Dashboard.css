@@ -1,0 +1,241 @@
+
+.dashboard-container {
+  width: 100%;
+}
+
+.dashboard-header {
+  margin-bottom: 28px;
+}
+
+.dashboard-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #dcdde1;
+  margin: 0 0 4px;
+}
+
+.dashboard-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: white;
+  padding: 20px 22px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.metric-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-label {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.card-icon.income-icon { background: #f0fdf4; }
+.card-icon.expense-icon { background: #fef2f2; }
+.card-icon.balance-icon { background: #eff6ff; }
+
+.card-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.income { color: #16a34a; }
+.expense { color: #dc2626; }
+.balance { color: #2563eb; }
+
+.card-footer {
+  font-size: 12px;
+  color: #94a3b8;
+  border-top: 1px solid #f8fafc;
+  padding-top: 12px;
+}
+
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+}
+
+.chart-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.chart-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.chart-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 3px 0 0;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 260px;
+}
+
+
+.table-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  overflow-x: auto;
+}
+
+.table-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.table-view-all {
+  font-size: 13px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.table-view-all:hover {
+  text-decoration: underline;
+}
+
+.transactions-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+.transactions-table th {
+  padding: 10px 14px;
+  text-align: left;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.transactions-table td {
+  padding: 13px 14px;
+  color: #334155;
+  font-size: 14px;
+  border-bottom: 1px solid #f8fafc;
+  vertical-align: middle;
+}
+
+.transactions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactions-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.category-badge {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.income-text {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.expense-text {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+
+@media (max-width: 1000px) {
+  .metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dashboard-title {
+    font-size: 20px;
+  }
+
+  .card-value {
+    font-size: 22px;
+  }
+
+  .chart-wrapper {
+    height: 220px;
+  }
+
+  .metric-card,
+  .chart-card,
+  .table-card {
+    padding: 16px;
+  }
+}
