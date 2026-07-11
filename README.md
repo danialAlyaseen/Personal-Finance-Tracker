@@ -9,7 +9,7 @@
 
 A full-stack web application for tracking personal income and expenses, with an interactive dashboard, transaction management, and secure user authentication.
 
-** Live demo:** [https://personal-finance-tracker-ten-tawny.vercel.app/]([https://personal-finance-tracker-rho-cyan.vercel.app/](https://personal-finance-tracker-ten-tawny.vercel.app/))
+** Live demo:** [personal-finance-tracker-ten-tawny.vercel.app](https://personal-finance-tracker-ten-tawny.vercel.app/)
 
 ## Features
 
